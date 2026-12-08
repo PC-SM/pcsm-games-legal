@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelfling — Guia do usuário</title>
+<style>
+  :root{--bg:#f3ebdd;--card:#fbf7ee;--fg:#1f1b18;--soft:#6b6156;--accent:#c2412d;--rule:rgba(31,27,24,.14)}
+  @media (prefers-color-scheme:dark){:root{--bg:#1b1815;--card:#242019;--fg:#f3ebdd;--soft:#b9afa0;--accent:#e2694f;--rule:rgba(243,235,221,.16);color-scheme:dark}}
+  body{background:var(--bg);color:var(--fg);margin:0;padding:0 20px;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 0 64px}
+  h1{font-size:clamp(2rem,6vw,2.8rem);margin:0 0 4px;font-weight:400}
+  .sub{color:var(--soft);margin:0 0 24px}
+  nav{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:8px 20px}
+  h2{font-size:1.15rem;color:var(--accent);margin:2.4em 0 .6em;border-bottom:1px solid var(--rule);padding-bottom:.4em}
+  ul{padding-left:1.2em} li{margin:.45em 0} a{color:var(--accent)}
+  .shots{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .shots img{width:min(100%,280px);height:auto;border-radius:16px;border:1px solid var(--rule)}
+  .foot{margin-top:3em;color:var(--soft);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Shelfling</h1>
+  <p class="sub">Guia do usuário — sua estante de livros no celular</p>
+  <nav><ul><li><a href="#adicionar">Adicionar um livro</a></li><li><a href="#planilha">Importar de planilha ou arquivo</a></li><li><a href="#organizar">Organizar a estante</a></li><li><a href="#livro">Ver o livro e anotar</a></li><li><a href="#buscar">Procurar na estante</a></li><li><a href="#quadro">Quadro de leitura</a></li><li><a href="#conta">Conta Google e nuvem</a></li></ul></nav>
+<h2 id="adicionar">Adicionar um livro</h2>
+<ul><li>Toque no botão <b>+</b>, digite o título (ou só o autor) e escolha o livro na lista. O app traz capa, páginas, ano e ISBN.</li><li>Se o livro não aparecer nos catálogos, use <b>Adicionar só com o nome</b>.</li><li>Nos apps <b>Kindle</b> e <b>Google Play Livros</b>, use <i>Compartilhar</i> e escolha o Shelfling. Se você copiar o link de um livro, o app também oferece adicioná-lo.</li></ul>
+<div class="shots"><img src="guia-shelfling/adicionar.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Adicionar um livro"><img src="guia-shelfling/escolher.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Adicionar um livro"></div>
+<h2 id="planilha">Importar de planilha ou arquivo</h2>
+<ul><li>No botão <b>+</b>, toque em <b>Importar de planilha ou arquivo</b>.</li><li>Aceita Excel (<b>.xlsx</b>) e <b>.csv</b>, .tsv ou .txt. A lista precisa de uma linha de cabeçalho com as colunas <b>Título</b> e, de preferência, <b>Autor</b>.</li><li>Só o título e o autor são usados para buscar os livros; as outras colunas são descartadas. Limites: 3 MB e 300 livros por vez.</li><li>No fim, um relatório mostra o que entrou, o que já estava na estante e o que não foi encontrado.</li></ul>
+<div class="shots"><img src="guia-shelfling/planilha.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Importar de planilha ou arquivo"></div>
+<h2 id="organizar">Organizar a estante</h2>
+<ul><li>Toque num livro para selecioná-lo. Embaixo aparecem os botões de <b>posição</b> (em pé, deitado ou capa de frente), <b>situação</b> (não lido, lendo, lido) e <b>Capa</b>.</li><li>Em <b>Capa</b> você fotografa a capa e a lombada do seu exemplar ou busca outra capa na internet.</li><li><b>Segure e arraste</b> o livro para mudar de lugar. Para excluir, leve-o até a lixeira que aparece à esquerda.</li><li>Para criar uma prateleira, puxe a estante além do fim e toque no <b>+</b> que aparece. Os botões flutuantes podem ser arrastados para onde você preferir.</li></ul>
+<div class="shots"><img src="guia-shelfling/acoes.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Organizar a estante"><img src="guia-shelfling/mover.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Organizar a estante"></div>
+<h2 id="livro">Ver o livro e anotar</h2>
+<ul><li>Toque no livro para ver a capa em tamanho grande. <b>Arraste para a esquerda</b> para ver as informações.</li><li>Escolha o tipo do livro, informe início e fim da leitura e escreva anotações. Toque fora dos campos para guardar o livro.</li></ul>
+<div class="shots"><img src="guia-shelfling/info.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Ver o livro e anotar"></div>
+<h2 id="buscar">Procurar na estante</h2>
+<ul><li>Toque na <b>lupa</b> e digite parte do título, do autor ou da série. Toque no resultado para a estante ir até o livro.</li></ul>
+<div class="shots"><img src="guia-shelfling/buscar.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Procurar na estante"></div>
+<h2 id="quadro">Quadro de leitura</h2>
+<ul><li>Sem nenhum livro selecionado, <b>arraste o dedo para a esquerda</b> sobre a estante. Arraste para a direita para voltar.</li><li>Veja quantos livros você tem, leu e está lendo, e as páginas lidas.</li><li>Registre a leitura de hoje ou de um dia passado pelo calendário, com um livro específico ou sem livro. A sequência de dias e semanas é calculada sozinha.</li><li>Em <b>Mostrar na estante</b>, filtre por situação, origem ou tipo.</li></ul>
+<div class="shots"><img src="guia-shelfling/leitura.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Quadro de leitura"><img src="guia-shelfling/filtros.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Quadro de leitura"></div>
+<h2 id="conta">Conta Google e nuvem</h2>
+<ul><li>No fim do quadro, toque em <b>Entrar com o Google</b> para guardar a estante numa pasta privada do app no seu Google Drive e abri-la em outro celular. O login é opcional.</li></ul>
+<div class="shots"><img src="guia-shelfling/conta.jpg" width="360" height="800" loading="lazy" alt="Tela do Shelfling: Conta Google e nuvem"></div>
+
+  <p class="foot">PCSM Games · <a href="privacy-shelfling.html">Política de privacidade</a></p>
+</div>
+</body>
+</html>
